@@ -3,8 +3,8 @@ Library    SeleniumLibrary
 Suite Setup         Open Browser           
 Suite Teardown      Close Browser   
 *** Variables ***
-${EMAIL}    datazxc4@gmail.com
-${PASSWORD}    Da_ta0654485617
+${EMAIL} 
+${PASSWORD}    
 
 ${EMAIL_INPUT}      name=tid
 ${PASSWORD_INPUT}   name=tpasswd
@@ -64,3 +64,4 @@ Health checkup history
 
 
 #robot test.robot
+
